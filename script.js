@@ -16,6 +16,7 @@ navigation.addEventListener('click', (event) => {
     navigation.classList.remove('is-open');
     menuButton.setAttribute('aria-expanded', 'false');
     menuButton.setAttribute('aria-label', 'Открыть меню');
+    menuButton.focus({ preventScroll: true });
   }
 });
 
